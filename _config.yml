@@ -94,6 +94,11 @@ exclude:
   - node_modules
   - vendor
   - README.md
+  - _drafts
+  - _posts
+  - _teaching
+  - _portfolio
+  - _talks
 keep_files:
   - .git
   - .svn
