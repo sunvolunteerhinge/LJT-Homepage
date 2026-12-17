@@ -5,9 +5,9 @@ title                    : "Junteng Liu"
 title_separator          : "-"
 name                     : &name "Junteng Liu"
 description              : &description "Junteng Liu's academic portfolio"
-url                      : https://sunvolunteerhinge.github.io
+url                      : https://suntvolunteerhinge.github.io
 baseurl                  : "/LJT-Homepage"
-repository               : "sunvolunteerhinge/LJT-Homepage"
+repository               : "suntvolunteerhinge/LJT-Homepage"
 
 # Site Author
 author:
