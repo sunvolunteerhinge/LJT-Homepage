@@ -82,6 +82,10 @@ talkmap_link             : false
 comments:
   provider               :
 
+# Social Sharing
+twitter:
+  username               : "junteng88716710"
+
 # Reading Files
 include:
   - .htaccess
